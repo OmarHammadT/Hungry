@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "440315440697",
+    "project_id": "hungry-72ecb",
+    "storage_bucket": "hungry-72ecb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440315440697:android:13e2978eb47137205a27e8",
+        "android_client_info": {
+          "package_name": "com.example.hungry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcS0PJ_BavSkmGB6apyHaBiWURSY4sLtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
