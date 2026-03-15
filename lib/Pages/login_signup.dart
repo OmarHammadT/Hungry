@@ -61,7 +61,9 @@ class _AccountPageState extends State<AccountPage> {
             await FirebaseAuth.instance.createUserWithEmailAndPassword(
               email: emailcontroller.text.trim(),
               password: passcontroller.text.trim(),
-            );
+            ).then((user){
+              user.user!.updateDisplayName(namecontroller.text.trim());
+            });
 
             showSnackbar("Account created successfully", Colors.green);
             Navigator.of(
